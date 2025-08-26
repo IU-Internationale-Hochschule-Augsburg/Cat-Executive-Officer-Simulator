@@ -1,0 +1,96 @@
+[gd_scene load_steps=9 format=3 uid="uid://brmuigdyh0j8d"]
+
+[ext_resource type="Theme" uid="uid://1sjy4hsnj7bo" path="res://assets/themes/Label.tres" id="1_83x62"]
+[ext_resource type="Script" uid="uid://cv0ov05uys048" path="res://scripts/EndDayScene.gd" id="1_mlufd"]
+[ext_resource type="Texture2D" uid="uid://bv5i2uhtv47s8" path="res://assets/sprites/Background/Background.png" id="2_jwlsy"]
+[ext_resource type="Theme" uid="uid://c4402flr6gcdr" path="res://assets/themes/Buttons.tres" id="2_mlufd"]
+[ext_resource type="Texture2D" uid="uid://b6756gs8l4iii" path="res://assets/sprites/Background/Foreground.png" id="3_b7wro"]
+[ext_resource type="StyleBox" uid="uid://do42xoy26g040" path="res://assets/themes/style_button.tres" id="4_ykd3t"]
+
+[sub_resource type="Theme" id="Theme_4h6b0"]
+
+[sub_resource type="Theme" id="Theme_ykd3t"]
+
+[node name="EndOfDayScene" type="Node2D"]
+script = ExtResource("1_mlufd")
+
+[node name="Background" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(1152, 648)
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+texture = ExtResource("2_jwlsy")
+expand_mode = 1
+
+[node name="Foreground" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(1152, 648)
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+texture = ExtResource("3_b7wro")
+expand_mode = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+light_mask = 0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.827451)
+
+[node name="EndOfDayCard" type="MarginContainer" parent="CanvasLayer"]
+top_level = true
+visibility_layer = 513
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -200.0
+offset_right = 300.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_4h6b0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/EndOfDayCard"]
+layout_mode = 2
+theme = SubResource("Theme_ykd3t")
+
+[node name="Header" type="Label" parent="CanvasLayer/EndOfDayCard/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_83x62")
+text = "Bericht Tag X"
+
+[node name="DeltaFirmValue" type="Label" parent="CanvasLayer/EndOfDayCard/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_83x62")
+text = "DeltaFirmValue"
+
+[node name="DeltaEmployeeCount" type="Label" parent="CanvasLayer/EndOfDayCard/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_83x62")
+text = "deltaEmplyeeCount"
+
+[node name="DeltaReputation" type="Label" parent="CanvasLayer/EndOfDayCard/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_83x62")
+text = "deltaReputation"
+
+[node name="DeltaCustomerCount" type="Label" parent="CanvasLayer/EndOfDayCard/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_83x62")
+text = "DeltaCustomerCount"
+
+[node name="StartDay" type="Button" parent="CanvasLayer/EndOfDayCard/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme = ExtResource("2_mlufd")
+theme_override_styles/normal = ExtResource("4_ykd3t")
+text = "Nächsten Tag Starten"
+
+[connection signal="pressed" from="CanvasLayer/EndOfDayCard/VBoxContainer/StartDay" to="." method="_start_next_day"]

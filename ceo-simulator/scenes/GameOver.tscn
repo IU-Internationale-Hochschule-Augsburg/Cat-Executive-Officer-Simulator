@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=3 uid="uid://y7ij5jepjkcr"]
+
+[ext_resource type="Theme" uid="uid://1sjy4hsnj7bo" path="res://assets/themes/Label.tres" id="1_vuicl"]
+[ext_resource type="Theme" uid="uid://c4402flr6gcdr" path="res://assets/themes/Buttons.tres" id="2_4noiy"]
+[ext_resource type="StyleBox" uid="uid://clvvgje23o8v4" path="res://assets/themes/button_hover.tres" id="3_gijjb"]
+[ext_resource type="Script" uid="uid://due57p7g786it" path="res://scripts/GameOverScript.gd" id="4_4noiy"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("4_4noiy")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1152.0
+offset_bottom = 655.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Row" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="Game Over" type="Label" parent="CenterContainer/Row"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 60
+text = "GAME OVER"
+
+[node name="Reason" type="Label" parent="CenterContainer/Row"]
+layout_mode = 2
+theme = ExtResource("1_vuicl")
+theme_override_font_sizes/font_size = 40
+text = "Reason"
+
+[node name="Restart" type="Button" parent="CenterContainer/Row"]
+layout_mode = 2
+theme = ExtResource("2_4noiy")
+theme_override_styles/normal = ExtResource("3_gijjb")
+text = "Spiel Neu Starten"
+
+[connection signal="pressed" from="CenterContainer/Row/Restart" to="." method="handle_restart_button"]

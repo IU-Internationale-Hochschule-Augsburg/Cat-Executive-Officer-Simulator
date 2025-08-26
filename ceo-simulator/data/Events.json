@@ -1,0 +1,3057 @@
+[
+  {
+	"uid": 1,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Remote-Work-Zuschuss",
+	"description": "Lisa schlägt vor, jedem Mitarbeitenden einen monatlichen Zuschuss für Home-Office-Zubehör zu gewähren.",
+	"news": "CEO Inc. investiert in die heimischen Büros seiner Angestellten.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 15,
+		  "consequenz": "Mitarbeiter:innen fühlen sich wertgeschätzt und bleiben der Firma treu."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 5,
+		  "consequenz": "Motivierte Teams steigern langfristig den Ertrag."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -10,
+		  "consequenz": "Die Firma wirkt unmodern und unzufriedenheitsfördernd."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige Talente suchen sich flexiblere Arbeitgeber."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 2,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "Server-Infrastruktur-Upgrade",
+	"description": "Kevin empfiehlt den Austausch alter Serverkomponenten durch modernere Hardware.",
+	"news": "CEO Inc. modernisiert seine Backend-Server für mehr Performance.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 8,
+		  "consequenz": "Schnellere Systeme erhöhen die Effizienz der Abläufe."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -3,
+		  "consequenz": "Wartungskosten sinken dank zuverlässigerer Hardware."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -5,
+		  "consequenz": "Alte Systeme verursachen immer wieder Ausfallzeiten."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 3,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Provisionserhöhung im Vertrieb",
+	"description": "Sandra fordert eine temporäre Anhebung der Verkaufsprovisionen um 2 %, um Quick Wins zu erzielen.",
+	"news": "CEO Inc. lockt Vertriebler mit höheren Provisionen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 12,
+		  "consequenz": "Motivierte Vertriebsmitarbeitende steigern kurzfristig den Umsatz."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": 20,
+		  "consequenz": "Durch aggressive Angebote gewinnen wir neue Kunden."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -8,
+		  "consequenz": "Der Anreiz fehlt, Deals jetzt zügig abzuschließen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige Sales-Talente wechseln zu lukrativeren Firmen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 4,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Buchhaltungssoftware-Update",
+	"description": "Bernd empfiehlt die neueste Version der Buchhaltungssoftware mit besseren Automatisierungen.",
+	"news": "CEO Inc. setzt auf modernisierte Accounting-Tools.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -4,
+		  "consequenz": "Weniger manuelle Eingriffe sparen Zeit und Geld."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Zuverlässigere Finanzberichte stärken das Vertrauen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 6,
+		  "consequenz": "Alte Prozesse verursachen weiterhin Aufwand und Kosten."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 5,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Mitarbeiter-Feedback-Umfrage",
+	"description": "Murat schlägt vor, einmal im Quartal eine anonyme Zufriedenheitsumfrage durchzuführen.",
+	"news": "CEO Inc. führt regelmäßige Mitarbeiter-Feedback-Runden ein.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 8,
+		  "consequenz": "Die Offenheit wird intern und extern positiv wahrgenommen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 5,
+		  "consequenz": "Gute Kommunikation fördert die Mitarbeiterbindung."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Mitarbeitende fühlen sich nicht ernst genommen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 6,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Dachterrasse als Chill-Out-Zone",
+	"description": "Lisa möchte die Dachterrasse in einen Lounge-Bereich mit Pflanzen und Liegestühlen umbauen.",
+	"news": "CEO Inc. plant luxuriöse Dachterrasse für Pausen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 10,
+		  "consequenz": "Die Umbaukosten belasten das Tagesbudget deutlich."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Das Office-Image wirkt moderner."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -5,
+		  "consequenz": "Kostenersparnis durch Verzicht auf den Umbau."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Belegschaft findet es schade, aber verständlich."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 7,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "KI-Chatbot von Externer Agentur",
+	"description": "Kevin präsentiert einen teuren Vorschlag für einen kundenspezifischen Chatbot von einer Agentur.",
+	"news": "CEO Inc. erwägt teuren KI-Chatbot-Einsatz.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 20,
+		  "consequenz": "Hohes Investitionsvolumen belastet Liquidität."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Automatisierter Support könnte langfristig helfen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -1,
+		  "consequenz": "Kunden zweifeln am Mehrwert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -10,
+		  "consequenz": "Einsparungen durch Verzicht auf das Projekt."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Kunden schätzen konservative Budgetkontrolle."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 8,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "24/7 Sales-Hotline",
+	"description": "Sandra will jederzeit erreichbare Vertriebsmitarbeitende einstellen.",
+	"news": "CEO Inc. plant Rund-um-die-Uhr-Vertriebshotline.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 12,
+		  "consequenz": "Hohe Personalkosten durch Schichtbetrieb."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": 30,
+		  "consequenz": "Neue Kunden werden auch außerhalb der Geschäftszeiten gewonnen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -8,
+		  "consequenz": "Kostenersparnis durch reguläre Öffnungszeiten."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Kunden finden feste Erreichbarkeitszeiten überschaubar."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 9,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Dienstwagen Ferrari für den CEO",
+	"description": "Bernd stellt die Kostenkalkulation für einen Luxus-Sportwagen als Dienstwagen vor.",
+	"news": "CEO Inc. erwägt Ferrari als Dienstwagen für den Vorstand.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 25,
+		  "consequenz": "Extrem hohe Unterhalts- und Leasingkosten."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -10,
+		  "consequenz": "Wird als protzig und unsensibel wahrgenommen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": 50,
+		  "consequenz": "Solides Sparen stärkt die Bilanz."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Die Öffentlichkeit lobt die Kostenkontrolle."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 10,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Spa-Bereich am Empfang",
+	"description": "Murat schlägt vor, im Eingangsbereich eine kleine Wellness-Ecke einzurichten.",
+	"news": "CEO Inc. plant Spa-Station für Mitarbeitende am Empfang.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 18,
+		  "consequenz": "Umbau verursacht erhebliche Kosten."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 10,
+		  "consequenz": "Mitarbeiter:innen fühlen sich besonders wertgeschätzt."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige finden den Bereich überflüssig."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -8,
+		  "consequenz": "Einsparungen beim Verzicht auf die Wellness-Ecke."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 11,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Flexible Kernarbeitszeiten",
+	"description": "Lisa möchte Gleitzeit mit Kernarbeitszeiten von 10 bis 15 Uhr einführen.",
+	"news": "CEO Inc. führt flexible Kernarbeitszeiten ein.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 10,
+		  "consequenz": "Work-Life-Balance verbessert sich spürbar."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Arbeitgeberattraktivität steigt."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -5,
+		  "consequenz": "Weniger Überschneidungen zeitintensiver Projekte."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Wird als unflexibel kritisiert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 12,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "Automatisierte Kaffee-Nachbestellung",
+	"description": "Kevin schlägt ein System vor, das automatisch Kaffeebohnen nachbestellt, wenn der Vorrat zur Neige geht.",
+	"news": "CEO Inc. optimiert Kaffeebeschaffung mit IoT.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -3,
+		  "consequenz": "Bequemlichkeit reduziert Aufwand für Bestellungen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Mitarbeitende schätzen die nahtlose Versorgung."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 2,
+		  "consequenz": "Manuelle Nachbestellung bleibt bestehen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -2,
+		  "consequenz": "Kleines Ärgernis durch leeren Vorrat."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 13,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Aggressive Rabattaktion",
+	"description": "Sandra plant eine zeitlich begrenzte Rabattkampagne von 30 % auf Bestandskunden.",
+	"news": "CEO Inc. startet aggressive Rabattoffensive.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 50,
+		  "consequenz": "Viele Bestandskund:innen nutzen das Sonderangebot."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -10,
+		  "consequenz": "Niedrigere Margen durch hohe Rabatte."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": -20,
+		  "consequenz": "Umsatzpotenzial bleibt ungenutzt."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 5,
+		  "consequenz": "Margenerhalt stabilisiert den Gewinn."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 14,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Strengere Audit-Kontrollen",
+	"description": "Bernd empfiehlt, interne Audits zu verschärfen und stichprobenartige Kontrollen einzuführen.",
+	"news": "CEO Inc. verstärkt interne Revision.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Erhöhtes Vertrauen externer Stakeholder."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -3,
+		  "consequenz": "Zusätzlicher Aufwand verlangsamt Prozesse."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Risiko unentdeckter Fehler steigt."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -2,
+		  "consequenz": "Geringere Kosten durch weniger Personalaufwand."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 15,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Partnerschaft mit Food-Truck",
+	"description": "Murat schlägt eine wöchentliche Stationierung eines Food-Trucks vor, um das Mittagsangebot zu erweitern.",
+	"news": "CEO Inc. kooperiert mit lokalem Food-Truck-Anbieter.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 6,
+		  "consequenz": "Mitarbeitende genießen das abwechslungsreiche Mittagessen."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 4,
+		  "consequenz": "Kosten für externe Dienstleistung fallen an."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -4,
+		  "consequenz": "Einfallslosigkeit bei Mittagsoptionen wird kritisiert."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -1,
+		  "consequenz": "Minimaler Kostenvorteil ohne externe Verpflegung."
+		}
+	  ]
+	}
+  },
+	{
+	"uid": 16,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Office Karaoke Pflicht",
+	"description": "Lisa schlägt vor, jeden Montagmorgen eine einstündige Karaoke-Session in der Cafeteria zu veranstalten – Pflicht für alle!",
+	"news": "CEO Inc. führt gesungene Status-Updates ein.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 12,
+		  "consequenz": "Die Teams lernen sich besser kennen und bleiben motiviert."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Die Firma wirkt kreativ und teamorientiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Mitarbeiter:innen fühlen sich bevormundet und kündigen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Externe finden die Idee infantil."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 17,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "Automatischer Büro-Ping-Pong-Roboter",
+	"description": "Kevin installiert einen Roboter, der zufällig Pings via Chat verschickt, um Mitarbeitende zum Pong zu animieren.",
+	"news": "CEO Inc. testet spielerische IT-Gadgets gegen Langeweile.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 7,
+		  "consequenz": "Kurze Pausen steigern langfristig die Produktivität."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -2,
+		  "consequenz": "Geringer Wartungsaufwand dank stabiler Robotertechnik."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -6,
+		  "consequenz": "Langeweile führt zu unproduktiven Unterhaltungen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 18,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Couch-Giveaway",
+	"description": "Sandra möchte jede Abteilung mit einer Designer-Couch ausstatten, damit sie ‚stylisch brainstormen‘ kann.",
+	"news": "CEO Inc. fördert kreative Sitzgelegenheiten.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 8,
+		  "consequenz": "Teams fühlen sich bequem und bleiben länger im Büro."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Modernes Office-Image überzeugt Bewerber:innen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": -30,
+		  "consequenz": "Hohe Anschaffungskosten belasten die Bilanz."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -4,
+		  "consequenz": "Weniger Begeisterung für unbequeme Bürostühle."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 19,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Donut-Budget-Unlimited",
+	"description": "Bernd schlägt vor, täglich eine Ladung Donuts auf Kosten der Firma zu bestellen.",
+	"news": "CEO Inc. wird süßigkeitenfreundlich.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 10,
+		  "consequenz": "Süßer Snack verbessert die Laune und Team-Spirit."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 3,
+		  "consequenz": "Motivierte Teams erzielen mehr Umsatz."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Mitarbeitende fühlen sich weniger wertgeschätzt."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige wechseln zu donutfreundlicheren Firmen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 20,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Hut-Tag",
+	"description": "Murat ruft einen wöchentlichen ‚Hut-Tag‘ aus, an dem alle Mitarbeitenden kreativ beköppeln.",
+	"news": "CEO Inc. etabliert schräge Kopfbedeckungen als Business-Uniform.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Die Firma wirkt kreativ und einfallsreich."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 6,
+		  "consequenz": "Teams freuen sich auf die verrückten Hüte."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Wirkt unprofessionell nach außen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 21,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Handgeschriebene Dankeskarten",
+	"description": "Lisa möchte jede Woche handgeschriebene Karten für Mitarbeitende verteilen lassen.",
+	"news": "CEO Inc. schickt Post statt E-Mails.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 6,
+		  "consequenz": "Wertschätzung wird spürbar und öffentlich gelobt."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Motivation sorgt für mehr abgeschlossene Projekte."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -3,
+		  "consequenz": "Weniger persönliche Wertschätzung demotiviert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 22,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "Emoji-Only Slack Day",
+	"description": "Kevin ordnet an, einen Tag lang nur mit Emojis in Slack zu kommunizieren.",
+	"news": "CEO Inc. testet nonverbale Kommunikation.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Wird als lustige Challenge aufgenommen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 5,
+		  "consequenz": "Teams finden kreative Wege zu kommunizieren."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -4,
+		  "consequenz": "Missverständnisse verzögern Projekte."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 23,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Gratis Espresso-Shots",
+	"description": "Sandra will eine Espressomaschine aufstellen, die gratis Shots ausgibt – rund um die Uhr.",
+	"news": "CEO Inc. erhöht den Koffeinpegel im Office.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 7,
+		  "consequenz": "Wachere Teams arbeiten härter."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Kaffee-Fans loben die Maßnahme."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 5,
+		  "consequenz": "Die Maschine verursacht hohe Betriebskosten."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Wird als ‚Zuckerversteher‘ kritisiert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 24,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Eiswagen-Woche",
+	"description": "Bernd schlägt vor, eine Woche lang täglich einen Eiswagen aufzustellen.",
+	"news": "CEO Inc. macht das Büro zum Sommerparadies.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 12,
+		  "consequenz": "Hohe Unkosten für tägliche Eislieferungen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Wirkt übertrieben süß."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 4,
+		  "consequenz": "Teams vermissen den spontanen Eisgenuss."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 3,
+		  "consequenz": "Eingesparte Kosten kommen der Bilanz zugute."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 25,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Nap-Pods installieren",
+	"description": "Murat möchte mehrere futuristische Nap-Pods für Powernaps zwischen Meetings.",
+	"news": "CEO Inc. testet Schlaf statt Kaffee.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 20,
+		  "consequenz": "Hohe Anschaffungskosten belasten das Budget."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 5,
+		  "consequenz": "Weniger Schlafpausen, klarere Deadlines."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 26,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Lächel-Training per App",
+	"description": "Lisa schlägt eine App vor, die Mitarbeitende per Kamera-Feedback zum Lächeln animiert.",
+	"news": "CEO Inc. fördert Zähnezeigen am Bildschirm.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Wird als zu künstlich wahrgenommen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -6,
+		  "consequenz": "Mitarbeitende fühlen sich überwacht."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Kompetente Ablehnung kommt gut an."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 3,
+		  "consequenz": "Besseres Arbeitsklima ohne Zwangslächeln."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 27,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "Handshake nur per Keyboard",
+	"description": "Kevin deaktiviert alle physischen Handshakes: Mitarbeitende sollen nur noch Tastenanschläge zur Begrüßung nutzen.",
+	"news": "CEO Inc. digitalisiert sogar die Begrüßung.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Mitarbeiter:innen fühlen sich unnahbar."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Wird als zu technisch kritisiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 4,
+		  "consequenz": "Direkter Kontakt fördert Geschäftsabschlüsse."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Wird als menschlich wahrgenommen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 28,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Megaphon-Vertriebszielschrei",
+	"description": "Sandra will Vertriebsziele künftig per Megaphon verkünden – stündlich und laut.",
+	"news": "CEO Inc. schreit Ziele in den Flur.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -4,
+		  "consequenz": "Die permanente Lautstärke stresst das Team."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Wird als aggressiv und unprofessionell wahrgenommen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Klares Nein punktet bei Mitarbeitenden."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 3,
+		  "consequenz": "Ruhigere Arbeitsatmosphäre steigert Output."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 29,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Excel-Dance-Off",
+	"description": "Bernd plant einen Dance-Off, bei dem nur Excel-Formeln statt Musik abgespielt werden.",
+	"news": "CEO Inc. mixt Tanz und Buchhaltung.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 10,
+		  "consequenz": "Kosten für Bühne und Technik werden fällig."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -2,
+		  "consequenz": "Unmotivierte Teilnehmende bremsen Projekte."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Team schätzt normale Präsentationen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 4,
+		  "consequenz": "Kein Zwangstanz entlastet die Belegschaft."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 30,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Bring-your-pet-to-work-Zirkus",
+	"description": "Murat lädt jeden Freitag Haustiere ins Büro, inklusive Hindernisparcours für Katzen & Hunde.",
+	"news": "CEO Inc. wird zum tierischen Erlebnispark.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 8,
+		  "consequenz": "Kosten für Parcours und Tierbetreuung steigen."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -3,
+		  "consequenz": "Chaos beeinträchtigt Deadlines."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 5,
+		  "consequenz": "Weniger Allergie-Ausfälle, höhere Produktivität."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Verantwortungsbewusster Umgang kommt gut an."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 31,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Winterjacken-Einheitslook",
+	"description": "Lisa möchte allen Mitarbeitenden identische Daunenjacken mit Firmenlogo verpassen.",
+	"news": "CEO Inc. kleidet seine Teams einheitlich ein.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 7,
+		  "consequenz": "Hohe Anschaffungskosten drücken die kurzfristige Liquidität."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Wird als Uniformzwang empfunden."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Geringere Ausgaben steigern den Gewinn."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 3,
+		  "consequenz": "Mehr Zufriedenheit ohne Zwangsbekleidung."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 32,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "VR-Weltraum-Meetings",
+	"description": "Kevin organisiert Meetings in einer VR-Simulation auf der ISS – jeder in Raumanzug.",
+	"news": "CEO Inc. hebt Besprechungen buchstäblich ab.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 5,
+		  "consequenz": "Innovative Idee fördert Teamgeist."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 6,
+		  "consequenz": "Hohe Lizenzkosten für VR-Software."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Wird als übertrieben betrachtet."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -2,
+		  "consequenz": "Wenige trauen sich in VR."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 33,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Karaoke-Verkaufs-Contest",
+	"description": "Sandra will Verkaufszahlen künftig in Karaoke-Battles umsetzen: Wer am lautesten singt, gewinnt Sales-Prämie.",
+	"news": "CEO Inc. kombiniert Musik und Umsatz.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 8,
+		  "consequenz": "Teamspirit durch gemeinsames Singen steigt."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 4,
+		  "consequenz": "Kosten für Technik und Moderation fallen an."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": -5,
+		  "consequenz": "Unprofessionelle Präsentation vergrault Kund:innen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Marktauftritte wirken unseriös."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 34,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Jahresabschluss-Laser-Show",
+	"description": "Bernd plant zum Jahresabschluss eine spektakuläre Laser-Show nach der Bilanzvorstellung.",
+	"news": "CEO Inc. geht beim Zahlen-Peak in die Lichtshow.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 7,
+		  "consequenz": "Beeindruckt Stakeholder und Presse."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 10,
+		  "consequenz": "Hohe Kosten für Technik und Sicherheit."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 3,
+		  "consequenz": "Eingesparte Ausgaben verbessern das Ergebnis."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Wird als langweilig empfunden."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 35,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin allerseits, was gibt's Neues im Büro-Dschungel?",
+	  "farewell": "Bleibt wachsam und einen guten Feierabend 🍻"
+	},
+	"title": "Büro-Haustier-Zoo",
+	"description": "Murat holt eine Auswahl exotischer Haustiere ins Büro – inklusive Lama & Papagei.",
+	"news": "CEO Inc. wird zum tierischen Erlebnispark.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 10,
+		  "consequenz": "Tierische Abwechslung steigert Motivation."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 12,
+		  "consequenz": "Kosten für Pflege und Futter sind enorm."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -4,
+		  "consequenz": "Tierschutz-Kritiker:innen melden sich zu Wort."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige fühlen sich durch Geruch & Lärm gestört."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 36,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Drohnen-Karaoke",
+	"description": "Lisa möchte Karaoke per fliegender Drohne im ganzen Büro verteilen – inklusive Sing-Boost per Propeller-Wind.",
+	"news": "CEO Inc. verbindet Drohnentechnik und Team-Entertainment.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Technikbegeisterte loben das futuristische Konzept."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 8,
+		  "consequenz": "Drohnen kosten in Anschaffung und Wartung."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": -20,
+		  "consequenz": "Schlechte Publicity nach Abstürzen droht."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": -5,
+		  "consequenz": "Kunden schreckt die Unruhe ab."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 37,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, Zeit für ein bisschen Code-Zauberei!",
+	  "farewell": "Bleibt bugsfrei und habt Spaß am Debuggen 🚀"
+	},
+	"title": "Chatbot als Bildschirmschoner",
+	"description": "Kevin schreibt einen Chatbot, der als Bildschirmschoner zufällig Unternehmensnews vorliest.",
+	"news": "CEO Inc. lässt Roboter plaudern, wenn niemand hinschaut.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 4,
+		  "consequenz": "Interne Infos werden spielerisch vermittelt."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Innovations-Image wird gestärkt."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -3,
+		  "consequenz": "Kein zusätzlicher Wartungsaufwand."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -1,
+		  "consequenz": "Weniger Ablenkung am Bildschirm."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 38,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, lasst uns den Umsatz in die Höhe treiben!",
+	  "farewell": "Verkauft fleißig weiter, ihr Rockstars 🤘"
+	},
+	"title": "Telepathie-Verkaufstest",
+	"description": "Sandra startet einen internen Test, Produkte per Gedankenkraft zu verkaufen – Brain-Computer-Interface inklusive.",
+	"news": "CEO Inc. will Gedankenverkäufer ausbilden.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 6,
+		  "consequenz": "Einige Kund:innen sind von der Technik fasziniert."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -1,
+		  "consequenz": "Anderen ist es zu esoterisch."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -4,
+		  "consequenz": "Science-Fiction-Projekt verschlingt Geld."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Pragmatische Ablehnung wird positiv bewertet."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 39,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, hier kommen die nackten Zahlen.",
+	  "farewell": "Zahlen lügen nicht, bis zum nächsten Report 📊"
+	},
+	"title": "Steuer-Sudoku-Wettbewerb",
+	"description": "Bernd veranstaltet einen Sudoku-Wettbewerb, bei dem statt Zahlen Steuerparagrafen eingesetzt werden.",
+	"news": "CEO Inc. kombiniert Rätseln und Steuerwissen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Geübte Mitarbeitende glänzen mit Paragrafenwissen."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -2,
+		  "consequenz": "Manche fühlen sich überfordert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Weniger Unterbrechungen durch Rätselrunden."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -1,
+		  "consequenz": "Ersparnis für Preise und Organisation."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 40,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, bitte bleibt heute kurz stehen für unsere felligen Kollegen!",
+	  "farewell": "Samtpfotige Grüße und bleibt menschlich 🐾"
+	},
+	"title": "HR-Therapiekatzen im Büro",
+	"description": "Lisa möchte für jede Abteilung eine flauschige Therapie-Katze einstellen, um Stress abzubauen.",
+	"news": "CEO Inc. setzt auf schnurrende Therapie am Arbeitsplatz.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 15,
+		  "consequenz": "Mitarbeitende fühlen sich wohler und weniger gestresst."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Das Unternehmen wirkt innovativ und fürsorglich."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige wünschen sich die flauschige Gesellschaft sehr."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 41,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, heute gibt’s Toast… äh, Daten!",
+	  "farewell": "Bleibt knusprig und fehlerfrei 🍞💻"
+	},
+	"title": "Server-Cluster aus Toastern",
+	"description": "Kevin ersetzt das Rechenzentrum durch vernetzte Toaster, die Strom und Toasterbrot verarbeiten.",
+	"news": "CEO Inc. revolutioniert IT-Infrastruktur mit Frühstücksgeräten.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 12,
+		  "consequenz": "Ungewöhnliche Architektur steigert System-Performance."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Technikpresse ist begeistert von der Kreativität."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -6,
+		  "consequenz": "Fehlende Zuverlässigkeit reduziert den Durchsatz."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Fachwelt hält das Konzept für unsinnig."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 42,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, heute verkaufe ich euch Gedanken!",
+	  "farewell": "Verkauft was das Gehirn hergibt 🧠💥"
+	},
+	"title": "Verkauf per Gedankenkontrolle",
+	"description": "Sandra testet ein Brain-Computer-Interface, um Produkte direkt aus den Köpfen der Kunden zu verkaufen.",
+	"news": "CEO Inc. wagt den Sprung in die Science-Fiction-Vermarktung.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 25,
+		  "consequenz": "Neugierige Kund:innen probieren die Telepathie aus."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 10,
+		  "consequenz": "Innovative Vertriebsmethode boostet die Umsätze."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -15,
+		  "consequenz": "Die Öffentlichkeit hält uns für verrückt."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": -5,
+		  "consequenz": "Skeptische Kund:innen wenden sich ab."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 43,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, jetzt wird’s musikalisch – mit Nettozahlen!",
+	  "farewell": "Keep calm und Excel on 🎤📊"
+	},
+	"title": "Bilanzen im Rap-Battle-Format",
+	"description": "Bernd möchte das Quartals-Reporting in einen Rap-Battle zwischen den Abteilungen verwandeln.",
+	"news": "CEO Inc. mixt Finanzen mit Hip-Hop-Kultur.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 8,
+		  "consequenz": "Innovationsfreudigkeit beeindruckt Partner."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 5,
+		  "consequenz": "Motivierte Teams liefern bessere Zahlen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Zu viel Show, zu wenig Substanz."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 44,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin, heute geht’s gefährlich zu… oder fast!",
+	  "farewell": "Passt auf eure Zehen auf 🦁🎪"
+	},
+	"title": "Büro-Zirkus mit echten Löwen",
+	"description": "Murat will eine Zirkus-Vorstellung mit echten Löwen in der Empfangshalle veranstalten.",
+	"news": "CEO Inc. bringt Großkatzen ins Firmenfoyer.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 20,
+		  "consequenz": "Medien stürzen sich auf das gewagte Spektakel."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 10,
+		  "consequenz": "Mitarbeitende lieben das tierische Spektakel."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -10,
+		  "consequenz": "Tierschützer:innen protestieren lautstark."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige fühlen sich unsicher und fehlen häufiger."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 45,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, Zeit für verbindliche Einhörner!",
+	  "farewell": "Feenstaubige Grüße und bleibt einzigartig 🦄"
+	},
+	"title": "Mandatory Einhornkostüm-Tag",
+	"description": "Lisa ordnet an, dass alle Mitarbeitenden einmal pro Monat im Einhornkostüm erscheinen müssen.",
+	"news": "CEO Inc. verordnet magische Dresscodes.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -10,
+		  "consequenz": "Viele finden den Zwang albern und kündigen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Wirkt als Marketing-Gag nach hinten los."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Team feiert die klare Haltung gegen Zwang."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 2,
+		  "consequenz": "Zufriedenheit steigt ohne Kostümpflicht."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 46,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, heute schmeckt’s nach Pizza und Protokollen!",
+	  "farewell": "Bleibt datengeil und lecker 🍕🛡️"
+	},
+	"title": "Firewall aus Pizzaschachteln",
+	"description": "Kevin stapelt Pizzaschachteln um die Server als kreative Firewall.",
+	"news": "CEO Inc. testet kulinarische Cyber-Security.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -8,
+		  "consequenz": "Häufige Käse- und Kartonträgerprozesse stören den Betrieb."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 5,
+		  "consequenz": "Laufende Kosten für Pizzalieferungen steigen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -3,
+		  "consequenz": "Weniger Lebensmittelverschwendung."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Normaler Betrieb ohne Käseblockaden läuft flüssiger."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 47,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, heute rollen wir zum Abschluss!",
+	  "farewell": "Bleibt geschmeidig und zielstark 🛼💼"
+	},
+	"title": "Verkauf auf Rollschuhen",
+	"description": "Sandra fordert, dass alle Sales-Mitarbeitenden beim Kundenbesuch Rollschuhe tragen.",
+	"news": "CEO Inc. rollt neue Vertriebsmethoden aus.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -10,
+		  "consequenz": "Rutschige Präsentationen führen zu Pannen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -4,
+		  "consequenz": "Wirkt wenig seriös."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 3,
+		  "consequenz": "Verkaufsgespräche verlaufen stabiler ohne Balancierakt."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Kunden schätzen professionelle Auftritte."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 48,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, heute tauchen wir tief in Paragrafenzirkus ein!",
+	  "farewell": "Bis zum nächsten mathematischen Kunststück 📐"
+	},
+	"title": "Dienstwagen aus Goldbarren",
+	"description": "Bernd will den Firmenwagenbestand durch umgeschmolzene Goldbarren ersetzen.",
+	"news": "CEO Inc. legt Autos auf Goldgleise.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 30,
+		  "consequenz": "Enorme Kosten durch Material- und Prägeaufwand."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -8,
+		  "consequenz": "Wird als protziger Wahnsinn kritisiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": 40,
+		  "consequenz": "Ersparnis durch Verzicht auf den Goldrausch."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Verantwortungsvolle Finanzpolitik punktet."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 49,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin, die Jenga-Architekten sind los!",
+	  "farewell": "Lasst die Steine nicht wackeln 🏢🧱"
+	},
+	"title": "Büroturmbau mit Jenga-Steinen",
+	"description": "Murat fordert, das Bürogebäude als gigantisches Jenga-Modell nachzubauen.",
+	"news": "CEO Inc. will das Hauptquartier spielerisch neu errichten.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 20,
+		  "consequenz": "Aufwand und Aufwand für das Nachlegen hält alle auf Trab."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Zu verspielt für ein seriöses Image."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -5,
+		  "consequenz": "Keine Baupausen bedeuten mehr produktive Zeit."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Verzicht wird als sinnvolle Entscheidung gefeiert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 50,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, wir gehen heute rollend zur Notfallstation!",
+	  "farewell": "Bleibt gesund und beweglich 🚑"
+	},
+	"title": "Ambulanz auf Rädern im Büro",
+	"description": "Lisa will eine fahrbare Ambulanz im Büroflur für kleine Unfälle stationieren.",
+	"news": "CEO Inc. macht Erste Hilfe mobil.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 15,
+		  "consequenz": "Hohes Investment in Fahrzeug und Ausstattung."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 10,
+		  "consequenz": "Sicherheitsbewusstsein wird gelobt."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -8,
+		  "consequenz": "Den Mitarbeitenden fehlt das schnelle Servicegefühl."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Unsicherheit sorgt für mehr Krankmeldungen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 51,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, heute trifft KI die Entscheidungen!",
+	  "farewell": "Möge die Maschine mit euch sein 🤖"
+	},
+	"title": "KI entscheidet über Kaffeepausen",
+	"description": "Kevin programmiert eine KI, die per Algorithmus Pausenintervalle für jede/n Mitarbeiter:in festlegt.",
+	"news": "CEO Inc. überlässt Pausen der künstlichen Intelligenz.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 8,
+		  "consequenz": "Optimierte Pausenzeiten steigern die Effizienz."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 4,
+		  "consequenz": "Investition in KI-Entwicklung fällt an."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -5,
+		  "consequenz": "Selbstbestimmte Pausen verbessern die Zufriedenheit."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -4,
+		  "consequenz": "Unflexible Vorgaben frustrieren das Team."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 52,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, heute streamen wir live unser Leben!",
+	  "farewell": "Bleibt im Bild und trefft den Abschluss 🎥"
+	},
+	"title": "24-Stunden-Live-Stream des Vertriebsteams",
+	"description": "Sandra will jeden Arbeitsschritt des Vertriebsteams rund um die Uhr online senden.",
+	"news": "CEO Inc. lässt die Welt in Vertriebslive schauen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 15,
+		  "consequenz": "Kund:innen verfolgen gespannt den Arbeitsalltag."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Marktauftritte werden transparent gefeiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 8,
+		  "consequenz": "Hoher Streaming-Aufwand bindet Ressourcen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -7,
+		  "consequenz": "Privatsphäre-Bedenken überschatten das Format."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 53,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, heute lesen die Karten unsere Bilanzen!",
+	  "farewell": "Bis zum nächsten Schicksalsschlag der Zahlen 🔮"
+	},
+	"title": "Buchhaltung per Tarotkarten",
+	"description": "Bernd schlägt vor, alle Finanzentscheidungen künftig über Tarot-Legungen zu treffen.",
+	"news": "CEO Inc. vertraut auf esoterische Bilanzierung.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 6,
+		  "consequenz": "Mystik-Interessierte finden uns spannend."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": 3,
+		  "consequenz": "Einige Kund:innen fühlen sich von der Spiritualität angezogen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -6,
+		  "consequenz": "Traditionsbewusste Partner:innen sind entsetzt."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": -4,
+		  "consequenz": "Wirtschaftskund:innen zweifeln an der Seriosität."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 54,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin, heute wird das Büro zur After-Hour-Location!",
+	  "farewell": "Vergesst die Tanzschuhe nicht 💃🕺"
+	},
+	"title": "Büro-Nachtclub nach Feierabend",
+	"description": "Murat will das Büro ab 18 Uhr in einen Nachtclub mit DJ und Discokugel verwandeln.",
+	"news": "CEO Inc. testet After-Work-Disko im Open-Space.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 8,
+		  "consequenz": "Motivierte Mitarbeitende feiern gemeinsam Erfolge."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Wird als außergewöhnliches Benefits-Angebot gefeiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 12,
+		  "consequenz": "Hohe Kosten für DJ, Licht und Security."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -6,
+		  "consequenz": "Folgetage leiden unter Müdigkeit und Ausfällen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 55,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, bitte bleibt heute kurz stehen für unsere felligen Kollegen!",
+	  "farewell": "Samtpfotige Grüße und bleibt menschlich 🐾"
+	},
+	"title": "HR-Therapiekatzen im Büro",
+	"description": "Lisa möchte für jede Abteilung eine flauschige Therapie-Katze einstellen, um Stress abzubauen.",
+	"news": "CEO Inc. setzt auf schnurrende Therapie am Arbeitsplatz.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 15,
+		  "consequenz": "Mitarbeitende fühlen sich wohler und weniger gestresst."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Das Unternehmen wirkt innovativ und fürsorglich."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige wünschen sich die flauschige Gesellschaft sehr."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 56,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, heute gibt’s Toast… äh, Daten!",
+	  "farewell": "Bleibt knusprig und fehlerfrei 🍞💻"
+	},
+	"title": "Server-Cluster aus Toastern",
+	"description": "Kevin ersetzt das Rechenzentrum durch vernetzte Toaster, die Strom und Toasterbrot verarbeiten.",
+	"news": "CEO Inc. revolutioniert IT-Infrastruktur mit Frühstücksgeräten.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 12,
+		  "consequenz": "Ungewöhnliche Architektur steigert System-Performance."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Technikpresse ist begeistert von der Kreativität."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -6,
+		  "consequenz": "Fehlende Zuverlässigkeit reduziert den Durchsatz."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -2,
+		  "consequenz": "Fachwelt hält das Konzept für unsinnig."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 57,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, heute verkaufe ich euch Gedanken!",
+	  "farewell": "Verkauft was das Gehirn hergibt 🧠💥"
+	},
+	"title": "Verkauf per Gedankenkontrolle",
+	"description": "Sandra testet ein Brain-Computer-Interface, um Produkte direkt aus den Köpfen der Kunden zu verkaufen.",
+	"news": "CEO Inc. wagt den Sprung in die Science-Fiction-Vermarktung.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 25,
+		  "consequenz": "Neugierige Kund:innen probieren die Telepathie aus."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 10,
+		  "consequenz": "Innovative Vertriebsmethode boostet die Umsätze."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -15,
+		  "consequenz": "Die Öffentlichkeit hält uns für verrückt."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": -5,
+		  "consequenz": "Skeptische Kund:innen wenden sich ab."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 58,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, jetzt wird’s musikalisch – mit Nettozahlen!",
+	  "farewell": "Keep calm und Excel on 🎤📊"
+	},
+	"title": "Bilanzen im Rap-Battle-Format",
+	"description": "Bernd möchte das Quartals-Reporting in einen Rap-Battle zwischen den Abteilungen verwandeln.",
+	"news": "CEO Inc. mixt Finanzen mit Hip-Hop-Kultur.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 8,
+		  "consequenz": "Innovationsfreudigkeit beeindruckt Partner."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 5,
+		  "consequenz": "Motivierte Teams liefern bessere Zahlen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Zu viel Show, zu wenig Substanz."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 59,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin, heute geht’s gefährlich zu… oder fast!",
+	  "farewell": "Passt auf eure Zehen auf 🦁🎪"
+	},
+	"title": "Büro-Zirkus mit echten Löwen",
+	"description": "Murat will eine Zirkus-Vorstellung mit echten Löwen in der Empfangshalle veranstalten.",
+	"news": "CEO Inc. bringt Großkatzen ins Firmenfoyer.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 20,
+		  "consequenz": "Medien stürzen sich auf das gewagte Spektakel."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 10,
+		  "consequenz": "Mitarbeitende lieben das tierische Spektakel."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -10,
+		  "consequenz": "Tierschützer:innen protestieren lautstark."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Einige fühlen sich unsicher und fehlen häufiger."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 60,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, Zeit für verbindliche Einhörner!",
+	  "farewell": "Feenstaubige Grüße und bleibt einzigartig 🦄"
+	},
+	"title": "Mandatory Einhornkostüm-Tag",
+	"description": "Lisa ordnet an, dass alle Mitarbeitenden einmal pro Monat im Einhornkostüm erscheinen müssen.",
+	"news": "CEO Inc. verordnet magische Dresscodes.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -10,
+		  "consequenz": "Viele finden den Zwang albern und kündigen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Wirkt als Marketing-Gag nach hinten los."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Team feiert die klare Haltung gegen Zwang."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": 2,
+		  "consequenz": "Zufriedenheit steigt ohne Kostümpflicht."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 61,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, heute schmeckt’s nach Pizza und Protokollen!",
+	  "farewell": "Bleibt datengeil und lecker 🍕🛡️"
+	},
+	"title": "Firewall aus Pizzaschachteln",
+	"description": "Kevin stapelt Pizzaschachteln um die Server als kreative Firewall.",
+	"news": "CEO Inc. testet kulinarische Cyber-Security.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -8,
+		  "consequenz": "Häufige Käse- und Kartonträgerprozesse stören den Betrieb."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 5,
+		  "consequenz": "Laufende Kosten für Pizzalieferungen steigen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -3,
+		  "consequenz": "Weniger Lebensmittelverschwendung."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Normaler Betrieb ohne Käseblockaden läuft flüssiger."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 62,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, heute rollen wir zum Abschluss!",
+	  "farewell": "Bleibt geschmeidig und zielstark 🛼💼"
+	},
+	"title": "Verkauf auf Rollschuhen",
+	"description": "Sandra fordert, dass alle Sales-Mitarbeitenden beim Kundenbesuch Rollschuhe tragen.",
+	"news": "CEO Inc. rollt neue Vertriebsmethoden aus.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -10,
+		  "consequenz": "Rutschige Präsentationen führen zu Pannen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -4,
+		  "consequenz": "Wirkt wenig seriös."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 3,
+		  "consequenz": "Verkaufsgespräche verlaufen stabiler ohne Balancierakt."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 2,
+		  "consequenz": "Kunden schätzen professionelle Auftritte."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 63,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, heute tauchen wir tief in Paragrafenzirkus ein!",
+	  "farewell": "Bis zum nächsten mathematischen Kunststück 📐"
+	},
+	"title": "Dienstwagen aus Goldbarren",
+	"description": "Bernd will den Firmenwagenbestand durch umgeschmolzene Goldbarren ersetzen.",
+	"news": "CEO Inc. legt Autos auf Goldgleise.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 30,
+		  "consequenz": "Enorme Kosten durch Material- und Prägeaufwand."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -8,
+		  "consequenz": "Wird als protziger Wahnsinn kritisiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": 40,
+		  "consequenz": "Ersparnis durch Verzicht auf den Goldrausch."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Verantwortungsvolle Finanzpolitik punktet."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 64,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin, die Jenga-Architekten sind los!",
+	  "farewell": "Lasst die Steine nicht wackeln 🏢🧱"
+	},
+	"title": "Büroturmbau mit Jenga-Steinen",
+	"description": "Murat fordert, das Bürogebäude als gigantisches Jenga-Modell nachzubauen.",
+	"news": "CEO Inc. will das Hauptquartier spielerisch neu errichten.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 20,
+		  "consequenz": "Aufwand und Aufwand für das Nachlegen hält alle auf Trab."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Zu verspielt für ein seriöses Image."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -5,
+		  "consequenz": "Keine Baupausen bedeuten mehr produktive Zeit."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 3,
+		  "consequenz": "Verzicht wird als sinnvolle Entscheidung gefeiert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 65,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, wir gehen heute rollend zur Notfallstation!",
+	  "farewell": "Bleibt gesund und beweglich 🚑"
+	},
+	"title": "Ambulanz auf Rädern im Büro",
+	"description": "Lisa will eine fahrbare Ambulanz im Büroflur für kleine Unfälle stationieren.",
+	"news": "CEO Inc. macht Erste Hilfe mobil.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 15,
+		  "consequenz": "Hohes Investment in Fahrzeug und Ausstattung."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 10,
+		  "consequenz": "Sicherheitsbewusstsein wird gelobt."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -8,
+		  "consequenz": "Den Mitarbeitenden fehlt das schnelle Servicegefühl."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -5,
+		  "consequenz": "Unsicherheit sorgt für mehr Krankmeldungen."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 66,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Hey Leute, heute trifft KI die Entscheidungen!",
+	  "farewell": "Möge die Maschine mit euch sein 🤖"
+	},
+	"title": "KI entscheidet über Kaffeepausen",
+	"description": "Kevin programmiert eine KI, die per Algorithmus Pausenintervalle für jede/n Mitarbeiter:in festlegt.",
+	"news": "CEO Inc. überlässt Pausen der künstlichen Intelligenz.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 8,
+		  "consequenz": "Optimierte Pausenzeiten steigern die Effizienz."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 4,
+		  "consequenz": "Investition in KI-Entwicklung fällt an."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -5,
+		  "consequenz": "Selbstbestimmte Pausen verbessern die Zufriedenheit."
+		},
+		{
+		  "ident": "employee_count",
+		  "baseValue": -4,
+		  "consequenz": "Unflexible Vorgaben frustrieren das Team."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 67,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Hallo Team, heute streamen wir live unser Leben!",
+	  "farewell": "Bleibt im Bild und trefft den Abschluss 🎥"
+	},
+	"title": "24-Stunden-Live-Stream des Vertriebsteams",
+	"description": "Sandra will jeden Arbeitsschritt des Vertriebsteams rund um die Uhr online senden.",
+	"news": "CEO Inc. lässt die Welt in Vertriebslive schauen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 15,
+		  "consequenz": "Kund:innen verfolgen gespannt den Arbeitsalltag."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Marktauftritte werden transparent gefeiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 8,
+		  "consequenz": "Hoher Streaming-Aufwand bindet Ressourcen."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -7,
+		  "consequenz": "Privatsphäre-Bedenken überschatten das Format."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 68,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Guten Tag, heute lesen die Karten unsere Bilanzen!",
+	  "farewell": "Bis zum nächsten Schicksalsschlag der Zahlen 🔮"
+	},
+	"title": "Buchhaltung per Tarotkarten",
+	"description": "Bernd schlägt vor, alle Finanzentscheidungen künftig über Tarot-Legungen zu treffen.",
+	"news": "CEO Inc. vertraut auf esoterische Bilanzierung.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 6,
+		  "consequenz": "Mystik-Interessierte finden uns spannend."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": 3,
+		  "consequenz": "Einige Kund:innen fühlen sich von der Spiritualität angezogen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -6,
+		  "consequenz": "Traditionsbewusste Partner:innen sind entsetzt."
+		},
+		{
+		  "ident": "customer_count",
+		  "baseValue": -4,
+		  "consequenz": "Wirtschaftskund:innen zweifeln an der Seriosität."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 69,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Moin, heute wird das Büro zur After-Hour-Location!",
+	  "farewell": "Vergesst die Tanzschuhe nicht 💃🕺"
+	},
+	"title": "Büro-Nachtclub nach Feierabend",
+	"description": "Murat will das Büro ab 18 Uhr in einen Nachtclub mit DJ und Discokugel verwandeln.",
+	"news": "CEO Inc. testet After-Work-Disko im Open-Space.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 8,
+		  "consequenz": "Motivierte Mitarbeitende feiern gemeinsam Erfolge."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 4,
+		  "consequenz": "Wird als außergewöhnliches Benefits-Angebot gefeiert."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": 12,
+		  "consequenz": "Hohe Kosten für DJ, Licht und Security."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -6,
+		  "consequenz": "Folgetage leiden unter Müdigkeit und Ausfällen."
+		}
+	  ]
+	}
+  },
+{
+	"uid": 70,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+	  "farewell": "Liebe Grüße und bleibt compliant 🌼"
+	},
+	"title": "Homeoffice-Regelung",
+	"description": "Lisa schlägt vor, zwei feste Homeoffice-Tage pro Woche einzuführen. 'Flexibilität ist das neue Schwarz!'",
+	"news": "CEO Inc. setzt auf hybrides Arbeiten – die Büros werden plötzlich leerer.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 8,
+		  "consequenz": "Mitarbeiter:innen fühlen sich wohler und kündigen seltener."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": 5,
+		  "consequenz": "Die Presse lobt die moderne Arbeitskultur."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -7,
+		  "consequenz": "Frust über fehlende Flexibilität treibt Fachkräfte zum Wechsel."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "CEO wird von Gewerkschaften boykottiert und muss zurücktreten."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 71,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Ey Chef, ich hab da was zusammengefrickelt, voll nice!",
+	  "farewell": "Muss weg, Server rebooten. Ciao Kakao!"
+	},
+	"title": "Dark Mode für alle",
+	"description": "Kevin schlägt vor, den Firmen-ERP komplett auf Dark Mode umzustellen. 'Das spart Strom, Chef!'",
+	"news": "CEO Inc. glänzt im Dunkeln – Kunden wundern sich über schwarze Rechnungen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 6,
+		  "consequenz": "Tech-Szene feiert die Firma als 'cool'."
+		},
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 2,
+		  "consequenz": "Geringere Energiekosten dank dunklerer Bildschirme."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -3,
+		  "consequenz": "Enttäuschte Entwickler:innen fühlen sich nicht ernst genommen."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Kevin sabotiert absichtlich das ERP, Firma steht still."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 72,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Also Leute, wir müssen ALLES verkaufen, ALLES!",
+	  "farewell": "Und denkt dran: Verkaufen, verkaufen, verkaufen!"
+	},
+	"title": "Vertrieb von Sauerstoff",
+	"description": "Sandra will Sauerstoff in Dosen verkaufen. 'Frische Luft ist der nächste Megatrend!'",
+	"news": "CEO Inc. startet den 'Air as a Service'-Hype.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 15,
+		  "consequenz": "Influencer kaufen die Dosen und machen virale Videos."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -5,
+		  "consequenz": "Firma wirkt ideenlos und uninnovativ."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Sandra rastet aus, zündet den Konferenzraum an – Game Over."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 73,
+	"category": "Kriminell",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Zahlen lügen nicht. Außer man bucht kreativ.",
+	  "farewell": "So, ich muss zurück zu meiner Pivot-Tabelle."
+	},
+	"title": "Kreative Bilanzierung",
+	"description": "Bernd schlägt vor, die Ausgaben in 'Forschung & Feelgood' umzubuchen, um Steuern zu sparen.",
+	"news": "CEO Inc. glänzt mit traumhaften Bilanzen – zumindest auf dem Papier.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 20,
+		  "consequenz": "Weniger Steuern bedeuten mehr Gewinn."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -8,
+		  "consequenz": "Gerüchte über 'Bilanzkosmetik' machen die Runde."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": -10,
+		  "consequenz": "Andere Firmen lachen über eure Naivität."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Bernd meldet die Firma anonym beim Finanzamt – sofortige Razzia."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 74,
+	"category": "Meme würdig",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Jo Chef, ich hab da was Geiles gesehen auf TikTok!",
+	  "farewell": "Mach keinen Stress, das Leben ist kein Bugreport."
+	},
+	"title": "NFT-Kaffeemarken",
+	"description": "Murat schlägt vor, NFT-Marken für jeden Kaffee im Büro zu verkaufen. 'Digitaler Latte-Art, Bruder!'",
+	"news": "CEO Inc. prägt virtuelle Kaffeebohnen.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 10,
+		  "consequenz": "Krypto-Bros kaufen die ersten 100 Kaffeemarken."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -3,
+		  "consequenz": "Rest der Welt lacht über die NFT-Idee."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": -5,
+		  "consequenz": "Krypto-Community boykottiert die Firma."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Murat mined mit dem Firmenserver Ethereum, Stromrechnung explodiert – Firma pleite."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 75,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Chef, wir sollten echt mal in Security investieren.",
+	  "farewell": "Sonst hol ich die Backups wieder von meiner Festplatte aus 2009."
+	},
+	"title": "IT-Sicherheitsaudit",
+	"description": "Kevin schlägt ein externes Audit vor. 'Sonst sind wir das nächste Leak-Meme!'",
+	"news": "CEO Inc. lässt Firewalls prüfen – kein Datenleck gefunden.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 7,
+		  "consequenz": "Kunden vertrauen euren Sicherheitsstandards mehr."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -5,
+		  "consequenz": "Kosten für externe Prüfer drücken das Budget."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": -15,
+		  "consequenz": "Ein Hackerangriff legt das System lahm."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Datenleck enthüllt CEO's Browser-Historie – Rücktritt sofort."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 76,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hallihallo! Ich hab da eine super Feelgood-Idee 🌸",
+	  "farewell": "Bleibt achtsam und compliant 💖"
+	},
+	"title": "Yoga-Kurs im Großraumbüro",
+	"description": "Lisa will jeden Morgen eine halbe Stunde Yoga im Büro einführen.",
+	"news": "CEO Inc. wirbt mit 'Corporate Stretching'.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 6,
+		  "consequenz": "Mitarbeiter:innen fühlen sich fitter und motivierter."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -4,
+		  "consequenz": "Social Media macht sich über den steifen CEO lustig."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "CEO verletzt sich beim Probe-Yoga peinlich und tritt zurück."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 77,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Brudi, hör mal zu, das könnte viral gehen!",
+	  "farewell": "Läuft bei dir, oder auch nicht."
+	},
+	"title": "Haustiere im Büro",
+	"description": "Murat will einen Büro-Zoo mit Ziegen und Hühnern im Pausenraum einrichten.",
+	"news": "CEO Inc. startet den ersten Streichelzoo-Co-Working-Space.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 9,
+		  "consequenz": "Medien feiern die 'tierfreundlichste Firma der Welt'."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -4,
+		  "consequenz": "Mitarbeiter:innen vermissen Kuschelfaktor und wechseln zur Konkurrenz."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Murat schmuggelt heimlich ein Pony ins Büro – Chaos, Firma schließt."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 78,
+	"category": "Kriminell",
+	"avatar": {
+	  "name": "Sandra aus dem Vertrieb",
+	  "greeting": "Chef! Wir machen jetzt den ganz großen Deal!",
+	  "farewell": "Wer nicht wagt, der nicht gewinnt!"
+	},
+	"title": "Bestechung im Ausland",
+	"description": "Sandra schlägt vor, in einem neuen Markt durch großzügige 'Gastgeschenke' schneller Kunden zu gewinnen.",
+	"news": "CEO Inc. expandiert auffällig reibungslos ins Ausland.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": 20,
+		  "consequenz": "Neue Verträge flattern im Akkord herein."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -12,
+		  "consequenz": "NGOs kritisieren dubiose Geschäftsmethoden."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -5,
+		  "consequenz": "Die Expansion dauert länger und kostet mehr."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Sandra besticht den CEO selbst – Skandal, sofortige Absetzung."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 79,
+	"category": "Meme würdig",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Schon mal überlegt, wie viele Memes ein Kontoauszug wert ist?",
+	  "farewell": "Zurück zu Excel, da lacht wenigstens keiner."
+	},
+	"title": "Shitpost-Marketing",
+	"description": "Bernd schlägt vor, das offizielle Firmenkonto nur noch mit Memes zu bespielen.",
+	"news": "CEO Inc. postet täglich Katzenbilder und Shitposts.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 12,
+		  "consequenz": "Internet feiert den CEO als Meme-Lord."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "customer_count",
+		  "baseValue": -8,
+		  "consequenz": "Junge Kundschaft wandert zur Konkurrenz ab."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Bernd postet CEO-Memes mit Steuernummern – Firma ruiniert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 80,
+	"category": "Realistisch",
+	"avatar": {
+	  "name": "Lisa von HR",
+	  "greeting": "Hi zusammen 🌼, Zeit für ein sensibles Thema.",
+	  "farewell": "Danke für eure Empathie 💚"
+	},
+	"title": "Diversity-Programm",
+	"description": "Lisa will ein internes Diversity-Training einführen.",
+	"news": "CEO Inc. startet einen Kulturwandel-Workshop.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "reputation",
+		  "baseValue": 10,
+		  "consequenz": "Öffentlichkeit lobt die offene Unternehmenskultur."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": -6,
+		  "consequenz": "Unzufriedene Mitarbeitende verlassen die Firma."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "CEO wird wegen diskriminierender Aussagen in alten Tweets gecancelt."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 81,
+	"category": "Humorvoll",
+	"avatar": {
+	  "name": "Murat vom Empfang",
+	  "greeting": "Ey Chef, hab 'ne krasse Idee!",
+	  "farewell": "Hau rein, ich geh Döner holen."
+	},
+	"title": "Döner-Flatrate",
+	"description": "Murat schlägt vor, allen Mitarbeitenden eine Döner-Flatrate zu geben.",
+	"news": "CEO Inc. wirbt mit 'All you can Döner' für Fachkräfte.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "employee_count",
+		  "baseValue": 12,
+		  "consequenz": "Neue Bewerbungen stapeln sich."
+		},
+		{
+		  "ident": "static_daily_loss",
+		  "baseValue": -6,
+		  "consequenz": "Essenskosten explodieren durch tägliche Döner-Rechnungen."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "reputation",
+		  "baseValue": -4,
+		  "consequenz": "Social Media macht sich über das spaßfreie Unternehmen lustig."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Mitarbeiter:innen streiken – 'Ohne Döner keine Arbeit!'"
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 82,
+	"category": "Verrückt",
+	"avatar": {
+	  "name": "Kevin aus der IT",
+	  "greeting": "Ich hab da was gebaut mit KI, Chef!",
+	  "farewell": "Wenn's abstürzt, war’s die Beta-Version."
+	},
+	"title": "KI-CEO",
+	"description": "Kevin schlägt vor, die Firmenleitung komplett einer KI zu übergeben.",
+	"news": "CEO Inc. wird offiziell von einer künstlichen Intelligenz geführt.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 25,
+		  "consequenz": "KI optimiert alles gnadenlos effizient."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -10,
+		  "consequenz": "Menschen misstrauen der seelenlosen Führung."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "firm_value",
+		  "baseValue": -8,
+		  "consequenz": "Investoren enttäuscht über fehlende Innovationsbereitschaft."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Kevin ersetzt CEO heimlich mit Chatbot – Chaos, Firma kollabiert."
+		}
+	  ]
+	}
+  },
+  {
+	"uid": 83,
+	"category": "Kriminell",
+	"avatar": {
+	  "name": "Bernd aus der Buchhaltung",
+	  "greeting": "Wir könnten theoretisch… naja, egal.",
+	  "farewell": "Ich sag nur: Excel kennt keine Moral."
+	},
+	"title": "Illegale Datenverkäufe",
+	"description": "Bernd schlägt vor, Kundendaten heimlich an Werbepartner zu verkaufen.",
+	"news": "CEO Inc. steigert Einnahmen durch 'neue Partner'.",
+	"effekt": {
+	  "accept": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": 18,
+		  "consequenz": "Zusätzliche Einnahmen durch Datenhandel."
+		},
+		{
+		  "ident": "reputation",
+		  "baseValue": -20,
+		  "consequenz": "Kunden fühlen sich betrogen, Vertrauensverlust."
+		}
+	  ],
+	  "decline": [
+		{
+		  "ident": "profit_gain",
+		  "baseValue": -4,
+		  "consequenz": "Einnahmen stagnieren, während Konkurrenten tricksen."
+		},
+		{
+		  "ident": "special",
+		  "consequenz": "Whistleblower veröffentlicht CEO-Mailverkehr – CEO im Gefängnis."
+		}
+	  ]
+	}
+  }
+]

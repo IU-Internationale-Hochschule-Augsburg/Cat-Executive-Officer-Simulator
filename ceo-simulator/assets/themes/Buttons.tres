@@ -1,0 +1,13 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://c4402flr6gcdr"]
+
+[ext_resource type="FontFile" uid="uid://brpm66mcnfyvw" path="res://assets/font/Roboto/static/Roboto-Medium.ttf" id="1_lyogy"]
+[ext_resource type="StyleBox" uid="uid://clvvgje23o8v4" path="res://assets/themes/button_hover.tres" id="2_putgp"]
+[ext_resource type="StyleBox" uid="uid://do42xoy26g040" path="res://assets/themes/style_button.tres" id="3_w8s25"]
+
+[resource]
+Button/colors/ba = Color(0, 0, 0, 1)
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/font_sizes/font_size = 18
+Button/fonts/font = ExtResource("1_lyogy")
+Button/styles/hover = ExtResource("2_putgp")
+Button/styles/normal = ExtResource("3_w8s25")

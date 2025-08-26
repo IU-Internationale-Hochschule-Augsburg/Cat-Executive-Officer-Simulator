@@ -1,0 +1,127 @@
+[gd_scene load_steps=8 format=3 uid="uid://ba7jc64mijluw"]
+
+[ext_resource type="Script" uid="uid://bpod1bu1n01d1" path="res://scripts/EventPopup.gd" id="1_gtmnp"]
+[ext_resource type="Theme" uid="uid://1sjy4hsnj7bo" path="res://assets/themes/Label.tres" id="2_0mxq1"]
+[ext_resource type="Theme" uid="uid://c4402flr6gcdr" path="res://assets/themes/Buttons.tres" id="2_sswgs"]
+[ext_resource type="StyleBox" uid="uid://do42xoy26g040" path="res://assets/themes/style_button.tres" id="3_0mxq1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0mxq1"]
+bg_color = Color(0, 0, 0, 0.847059)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+
+[sub_resource type="Theme" id="Theme_njgdd"]
+
+[sub_resource type="Theme" id="Theme_0mxq1"]
+
+[node name="EventPopup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gtmnp")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer"]
+layout_mode = 2
+localize_numeral_system = false
+theme_override_styles/panel = SubResource("StyleBoxFlat_0mxq1")
+
+[node name="PaddingContainer" type="MarginContainer" parent="CenterContainer/PanelContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+localize_numeral_system = false
+theme = SubResource("Theme_njgdd")
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/PaddingContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_0mxq1")
+text = "TitleLabel"
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="CategoryLabel" type="Label" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/MarginContainer"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="AvatarGreeting" type="Label" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_0mxq1")
+text = "Avatar Greeting"
+
+[node name="DescriptionLabel" type="Label" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_0mxq1")
+text = "DescriptionLabel"
+
+[node name="AvatarFarewell" type="Label" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+size_flags_vertical = 3
+theme = ExtResource("2_0mxq1")
+text = "Avatar Farewell"
+
+[node name="AvatarName" type="Label" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_0mxq1")
+text = "AvatarName"
+
+[node name="Coloums" type="HBoxContainer" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+theme_override_constants/separation = 32
+
+[node name="AcceptColoum" type="VBoxContainer" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/Coloums"]
+layout_mode = 2
+theme = SubResource("Theme_0mxq1")
+
+[node name="Accept" type="Button" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/Coloums/AcceptColoum"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_sswgs")
+theme_override_styles/normal = ExtResource("3_0mxq1")
+text = "Accept"
+
+[node name="DeclineColoum" type="VBoxContainer" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/Coloums"]
+layout_mode = 2
+
+[node name="Decline" type="Button" parent="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/Coloums/DeclineColoum"]
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("2_sswgs")
+theme_override_styles/normal = ExtResource("3_0mxq1")
+text = "Decline
+"
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/Coloums/AcceptColoum/Accept" to="." method="_on_accept_pressed"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/PaddingContainer/VBoxContainer/Coloums/DeclineColoum/Decline" to="." method="_on_decline_pressed"]

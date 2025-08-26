@@ -1,0 +1,126 @@
+ Du bist ein kreativer Spieleautor für das satirische Management-Spiel CEO Simulator.
+
+Bitte generiere {ANZ} Events der Kategorie {Kategorie} im untenstehenden JSON-Format. Achte darauf {ANZ} zu generieren die tendenziell besser bei accept, {ANZ} bei decline und {ANZ} bei denen man hart überlegen muss
+
+Die Events werden in einem textbasierten 2D-Spiel verwendet. Sie stammen jeweils von einem von fünf festen Avataren, deren Persönlichkeit sich im Tonfall der Beschreibung, Begrüßung und Verabschiedung widerspiegeln soll.
+
+Verwendetes JSON-Format für jedes Event:
+
+{
+  "uid": 1000,
+  "category": "Humorvoll",
+  "avatar": {
+    "name": "Lisa von HR",
+    "greeting": "Hallo zusammen 😊, ich hoffe, ihr habt alle eure Feelgood-Formulare ausgefüllt!",
+    "farewell": "Liebe Grüße und bleibt compliant 🌼"
+  },
+  "title": "Feelgood Friday",
+  "description": "Lisa schlägt vor, jeden Freitag um 14 Uhr eine digitale Achtsamkeitsminute einzuführen. Natürlich optional – aber wir bewerten das im 360°-Feedback.",
+  "news": "CEO Inc. startet Wohlfühl-Offensive: Freitage werden ab sofort 'gefühlt kürzer'.",
+  "effekt": {
+    "accept": [
+      {
+        "ident": "employee_count",
+        "baseValue": 10,
+        "consequenz": "Mitarbeiter:innen fühlen sich wohler und bleiben der Firma treu."
+      }
+    ],
+    "decline": [
+      {
+        "ident": "firm_value",
+        "baseValue": -50,
+        "consequenz": "Freitagnachmittags wird kaum noch gearbeitet – Umsatz sinkt."
+      },
+      {
+        "ident": "reputation",
+        "baseValue": -25,
+        "consequenz": "Kunden wundern sich warum keiner mehr ans Telefon geht"
+      }
+    ]
+  }
+}
+Zusätzliche Regeln: 
+Die Keys accept und decline innerhalb von Effekt beschreiben die Konsequenzen wenn die Entscheidung Akzeptiert oder Abgelehnt wird. Achte darauf, dass das Wording und die Werte das Korrekt wiederspiegeln. in diesem Beispiel:
+ "effekt": {
+      "accept": [
+        {
+          "ident": "profit_gain",
+          "baseValue": 12,
+          "consequenz": "Ungewöhnliche Architektur steigert System-Performance."
+        },
+        {
+          "ident": "reputation",
+          "baseValue": 3,
+          "consequenz": "Technikpresse ist begeistert von der Kreativität."
+        }
+      ],
+      "decline": [
+        {
+          "ident": "profit_gain",
+          "baseValue": -6,
+          "consequenz": "Fehlende Zuverlässigkeit reduziert den Durchsatz."
+        },
+        {
+          "ident": "reputation",
+          "baseValue": -2,
+          "consequenz": "Fachwelt hält das Konzept für unsinnig."
+        }
+      ]
+    }
+  },
+Passen die Elemente in decline besser zu accept. besser wäre: "Fehlende Zuverlässigkeit des Alt-Systems reduziert den Durchsatz." und "Fachwelt enttäuscht über fehlende Innovation."
+Jeder Event hat:
+
+0 bis 3 Einträge pro accept und decline Effekt
+
+Jeweils mit:
+
+ident: einer von 6 fixen Währungsschlüsseln:
+
+firm_value → aktueller Firmenwert (Start: 1000)
+
+profit_gain → täglicher Gewinnzuwachs
+
+customer_count → Anzahl an Kunden
+
+employee_count → Anzahl der Angestellten
+
+static_daily_loss → täglicher fixer Kostenverlust
+
+reputation → Ruf des Unternehmens
+
+baseValue: die numerische Auswirkung, Positiv bedeutet zuwachs, Negative abnahme
+
+consequenz: eine sprachlich ausgeschriebene Auswirkung, ohne Zahlen
+
+Events müssen gültiges JSON-Array ergeben
+
+uid beginnt bei 70 und zählt aufwärts
+
+Jeder Event ist einer der folgenden Kategorien zugeordnet:
+
+"Realistisch" – plausible Firmenentscheidungen
+
+"Humorvoll" – satirisch, aber nachvollziehbar
+
+"Verrückt" – völlig absurd, intern logisch
+
+"Kriminell" – moralisch fragwürdige, rechtlich graue Ideen
+
+"Meme würdig" – sehr internet-kulturell oder self-referenziell
+
+Verfügbare Avatare (jeweils 1 pro Event)
+Name	Rolle	Charakterbeschreibung
+Lisa von HR	Personalabteilung	Überfreundlich, compliance-fixiert
+Kevin aus der IT	IT	Nerdig, chaotisch, liebt Automatisierung
+Sandra aus dem Vertrieb	Sales	Laut, pushy, zu 110 % überzeugt
+Bernd aus der Buchhaltung	Buchhaltung	Trocken, Excel-verliebt, regelt
+Murat vom Empfang	Empfang & Alltagskenner	Sarkastisch, menschlich, alles im Blick
+
+Jeder Avatar-Block im Event enthält:
+
+name
+
+greeting – Begrüßung im Charakterstil
+
+farewell – Abgangsspruch im selben Stil

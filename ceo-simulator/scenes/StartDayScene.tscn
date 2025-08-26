@@ -1,0 +1,102 @@
+[gd_scene load_steps=8 format=3 uid="uid://djbeixb5uuf4v"]
+
+[ext_resource type="Script" uid="uid://bcm35ehtqlkic" path="res://scripts/StartDayScene.gd" id="1_ixtev"]
+[ext_resource type="Texture2D" uid="uid://bv5i2uhtv47s8" path="res://assets/sprites/Background/Background.png" id="2_bgkqg"]
+[ext_resource type="Theme" uid="uid://1sjy4hsnj7bo" path="res://assets/themes/Label.tres" id="2_simea"]
+[ext_resource type="Texture2D" uid="uid://b6756gs8l4iii" path="res://assets/sprites/Background/Foreground.png" id="3_8f51k"]
+[ext_resource type="Theme" uid="uid://c4402flr6gcdr" path="res://assets/themes/Buttons.tres" id="3_v7q5a"]
+[ext_resource type="StyleBox" uid="uid://do42xoy26g040" path="res://assets/themes/style_button.tres" id="4_v7q5a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sytj4"]
+bg_color = Color(0.227451, 0.266667, 0.364706, 0)
+border_width_bottom = 2
+expand_margin_bottom = 2.0
+
+[node name="StartDayScene" type="Node2D"]
+script = ExtResource("1_ixtev")
+
+[node name="Background" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(1152, 648)
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+texture = ExtResource("2_bgkqg")
+expand_mode = 1
+
+[node name="Foreground" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(1152, 648)
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+texture = ExtResource("3_8f51k")
+expand_mode = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.827451)
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -148.0
+offset_top = -223.0
+offset_right = 152.0
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer"]
+layout_mode = 2
+size_flags_stretch_ratio = 0.0
+
+[node name="Überschrifft" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_simea")
+theme_override_constants/paragraph_spacing = 1
+theme_override_styles/normal = SubResource("StyleBoxFlat_sytj4")
+text = "Heutige News"
+
+[node name="News1" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_simea")
+text = "News
+"
+
+[node name="News2" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_simea")
+text = "News
+"
+
+[node name="News3" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_simea")
+text = "News
+"
+
+[node name="ToTaskButton" type="Button" parent="CanvasLayer"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -250.0
+offset_right = 150.0
+offset_bottom = -200.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("3_v7q5a")
+theme_override_styles/normal = ExtResource("4_v7q5a")
+text = "Zu Deinen Aufgaben"
+
+[connection signal="pressed" from="CanvasLayer/ToTaskButton" to="." method="_on_to_task_button_pressed"]

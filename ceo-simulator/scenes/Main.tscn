@@ -1,0 +1,345 @@
+[gd_scene load_steps=33 format=3 uid="uid://c6oqr8klypiwe"]
+
+[ext_resource type="Script" uid="uid://b4r5tbic0q27v" path="res://scripts/main.gd" id="1_elqb8"]
+[ext_resource type="Theme" uid="uid://c4402flr6gcdr" path="res://assets/themes/Buttons.tres" id="2_0bbpv"]
+[ext_resource type="Texture2D" uid="uid://bv5i2uhtv47s8" path="res://assets/sprites/Background/Background.png" id="2_c01mt"]
+[ext_resource type="Theme" uid="uid://1sjy4hsnj7bo" path="res://assets/themes/Label.tres" id="2_rvslj"]
+[ext_resource type="Texture2D" uid="uid://bitj314vuksln" path="res://assets/sprites/Background/BackgroundOpenDoor.png" id="3_bjd11"]
+[ext_resource type="Texture2D" uid="uid://b6756gs8l4iii" path="res://assets/sprites/Background/Foreground.png" id="3_q8u5g"]
+[ext_resource type="Texture2D" uid="uid://o5vtmm4mpkt3" path="res://assets/sprites/Background/Steam1.png" id="4_jlsqs"]
+[ext_resource type="Texture2D" uid="uid://xabb1hocvf6l" path="res://assets/sprites/Background/CupShadow.png" id="4_lhr70"]
+[ext_resource type="Texture2D" uid="uid://c4xcbigqmk3jg" path="res://assets/sprites/Cats/Crude/Kevin.png" id="4_mwfav"]
+[ext_resource type="StyleBox" uid="uid://do42xoy26g040" path="res://assets/themes/style_button.tres" id="4_rarhs"]
+[ext_resource type="Texture2D" uid="uid://btlpsykjjywnt" path="res://assets/sprites/Cats/Crude/Kevin_Talking.png" id="5_3p2gp"]
+[ext_resource type="Texture2D" uid="uid://boa5rmrj3woqr" path="res://assets/sprites/Cats/Crude/Bernd.png" id="5_ft6cd"]
+[ext_resource type="Texture2D" uid="uid://df7imibitjj16" path="res://assets/sprites/Background/Steam2.png" id="5_q8u5g"]
+[ext_resource type="Texture2D" uid="uid://cuuuplscanghe" path="res://assets/sprites/Background/Steam3.png" id="6_wp0k4"]
+[ext_resource type="Texture2D" uid="uid://cq3byxfmbmnid" path="res://assets/sprites/Cats/Crude/Bernd_Talking.png" id="7_bb450"]
+[ext_resource type="Texture2D" uid="uid://bj0g4ubqwnkyw" path="res://assets/sprites/Cats/Crude/Murat.png" id="8_1nqs0"]
+[ext_resource type="Texture2D" uid="uid://bbmgg0iehx7i5" path="res://assets/sprites/Background/Steam4.png" id="8_bjd11"]
+[ext_resource type="Texture2D" uid="uid://byp6od0pg26um" path="res://assets/sprites/Cats/Crude/Murat_Talking.png" id="9_1iba3"]
+[ext_resource type="Texture2D" uid="uid://cs62r1psd2436" path="res://assets/sprites/Cats/Crude/Sandra.png" id="10_ebg2g"]
+[ext_resource type="Texture2D" uid="uid://cqvugscvuvpid" path="res://assets/sprites/Cats/Crude/Sandra_Talking.png" id="11_2ofn6"]
+[ext_resource type="Texture2D" uid="uid://ci2wt3frf6g7m" path="res://assets/sprites/Cats/Crude/Lisa.png" id="12_xa025"]
+[ext_resource type="Texture2D" uid="uid://d4clsbaakn3et" path="res://assets/sprites/Cats/Crude/Lisa_Talking.png" id="13_36rkl"]
+[ext_resource type="FontFile" uid="uid://l5nd7q7pkymu" path="res://assets/font/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf" id="13_qmy6f"]
+[ext_resource type="StyleBox" uid="uid://clvvgje23o8v4" path="res://assets/themes/button_hover.tres" id="16_cvmbd"]
+[ext_resource type="Texture2D" uid="uid://36gbqek2thgs" path="res://assets/sprites/Background/Paper.png" id="21_1iba3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cvmbd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_mwfav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3p2gp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mwfav")
+}],
+"loop": true,
+"name": &"talking",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nfivy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_ft6cd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_bb450")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yxlcp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_1nqs0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_1iba3")
+}],
+"loop": true,
+"name": &"Talking",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xa025"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_ebg2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_2ofn6")
+}],
+"loop": true,
+"name": &"talking",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fs0b5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_xa025")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_36rkl")
+}],
+"loop": true,
+"name": &"talking",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lhr70"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("4_jlsqs")
+}, {
+"duration": 2.0,
+"texture": ExtResource("6_wp0k4")
+}, {
+"duration": 2.0,
+"texture": ExtResource("5_q8u5g")
+}, {
+"duration": 2.0,
+"texture": ExtResource("8_bjd11")
+}],
+"loop": true,
+"name": &"Steam",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vcsgt"]
+content_margin_left = 18.0
+content_margin_top = 18.0
+content_margin_right = 18.0
+content_margin_bottom = 18.0
+bg_color = Color(0.368627, 0.341176, 0.407843, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_elqb8")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_c01mt")
+expand_mode = 1
+
+[node name="BackgroundOpenDoor" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_bjd11")
+expand_mode = 1
+
+[node name="Cats" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Kevin" type="Sprite2D" parent="Cats"]
+visible = false
+position = Vector2(836, 389)
+scale = Vector2(0.790993, 0.75037)
+texture = ExtResource("4_mwfav")
+
+[node name="Talking" type="AnimatedSprite2D" parent="Cats/Kevin"]
+sprite_frames = SubResource("SpriteFrames_cvmbd")
+animation = &"talking"
+autoplay = "talking"
+speed_scale = 2.0
+
+[node name="Bernd" type="Sprite2D" parent="Cats"]
+position = Vector2(836, 389)
+scale = Vector2(0.790993, 0.75037)
+texture = ExtResource("5_ft6cd")
+
+[node name="Talking" type="AnimatedSprite2D" parent="Cats/Bernd"]
+sprite_frames = SubResource("SpriteFrames_nfivy")
+animation = &"Talking"
+autoplay = "Talking"
+frame_progress = 0.837912
+speed_scale = 2.0
+
+[node name="Murat" type="Sprite2D" parent="Cats"]
+position = Vector2(836, 389)
+scale = Vector2(0.790993, 0.75037)
+texture = ExtResource("8_1nqs0")
+
+[node name="Talking" type="AnimatedSprite2D" parent="Cats/Murat"]
+sprite_frames = SubResource("SpriteFrames_yxlcp")
+animation = &"Talking"
+autoplay = "Talking"
+frame = 1
+frame_progress = 0.509948
+speed_scale = 2.0
+
+[node name="Sandra" type="Sprite2D" parent="Cats"]
+position = Vector2(836, 389)
+scale = Vector2(0.790993, 0.75037)
+texture = ExtResource("10_ebg2g")
+
+[node name="Talking" type="AnimatedSprite2D" parent="Cats/Sandra"]
+sprite_frames = SubResource("SpriteFrames_xa025")
+animation = &"talking"
+autoplay = "talking"
+speed_scale = 2.0
+
+[node name="Lisa" type="Sprite2D" parent="Cats"]
+position = Vector2(836, 389)
+scale = Vector2(0.790993, 0.75037)
+texture = ExtResource("12_xa025")
+
+[node name="Talking" type="AnimatedSprite2D" parent="Cats/Lisa"]
+sprite_frames = SubResource("SpriteFrames_fs0b5")
+animation = &"talking"
+autoplay = "talking"
+speed_scale = 2.0
+
+[node name="Foreground" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_q8u5g")
+expand_mode = 1
+
+[node name="Paper" type="Sprite2D" parent="Foreground"]
+position = Vector2(140, 588)
+scale = Vector2(0.491304, 0.555866)
+texture = ExtResource("21_1iba3")
+
+[node name="Cup" type="Sprite2D" parent="Foreground"]
+position = Vector2(291, 509)
+scale = Vector2(0.663842, 0.679191)
+texture = ExtResource("4_lhr70")
+
+[node name="Steam" type="AnimatedSprite2D" parent="Foreground/Cup"]
+position = Vector2(20, -120)
+sprite_frames = SubResource("SpriteFrames_lhr70")
+animation = &"Steam"
+autoplay = "Steam"
+frame_progress = 0.32426
+
+[node name="RemainingTasks" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -155.0
+offset_top = 25.0
+offset_right = -25.0
+offset_bottom = 48.0
+grow_horizontal = 0
+theme = ExtResource("2_rvslj")
+text = "Remaining Tasks"
+
+[node name="GameCurrenciesContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.016
+anchor_top = 0.031
+anchor_right = 0.256
+anchor_bottom = 0.222
+offset_top = -0.0880013
+offset_right = 0.0879822
+offset_bottom = 0.143982
+theme_override_styles/panel = SubResource("StyleBoxFlat_vcsgt")
+
+[node name="GameCurrencies" type="VBoxContainer" parent="GameCurrenciesContainer"]
+layout_mode = 2
+
+[node name="DayLabel" type="Label" parent="GameCurrenciesContainer/GameCurrencies"]
+layout_mode = 2
+theme = ExtResource("2_rvslj")
+theme_override_fonts/font = ExtResource("13_qmy6f")
+theme_override_font_sizes/font_size = 42
+text = "Tag"
+
+[node name="FirmValueLabel" type="Label" parent="GameCurrenciesContainer/GameCurrencies"]
+layout_mode = 2
+theme = ExtResource("2_rvslj")
+theme_override_fonts/font = ExtResource("13_qmy6f")
+theme_override_font_sizes/font_size = 42
+text = "Firmenwert"
+
+[node name="CustomerLabel" type="Label" parent="GameCurrenciesContainer/GameCurrencies"]
+layout_mode = 2
+theme = ExtResource("2_rvslj")
+theme_override_fonts/font = ExtResource("13_qmy6f")
+theme_override_font_sizes/font_size = 42
+text = "Kunden"
+
+[node name="EmployeeLabel" type="Label" parent="GameCurrenciesContainer/GameCurrencies"]
+layout_mode = 2
+theme = ExtResource("2_rvslj")
+theme_override_fonts/font = ExtResource("13_qmy6f")
+theme_override_font_sizes/font_size = 42
+text = "Angestellte"
+
+[node name="EndDay" type="Button" parent="."]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 312.0
+offset_right = 719.0
+offset_bottom = 458.0
+theme = ExtResource("2_0bbpv")
+theme_override_styles/normal = ExtResource("4_rarhs")
+text = "Arbeitstag Beenden"
+
+[node name="NextTask" type="Button" parent="."]
+layout_mode = 0
+offset_left = 416.0
+offset_top = 311.0
+offset_right = 719.0
+offset_bottom = 458.0
+theme = ExtResource("2_0bbpv")
+theme_override_font_sizes/font_size = 27
+theme_override_styles/hover = ExtResource("16_cvmbd")
+theme_override_styles/normal = ExtResource("4_rarhs")
+text = "Nächste Entscheidung"
+
+[connection signal="resized" from="." to="." method="_on_resize"]
+[connection signal="pressed" from="EndDay" to="." method="_on_EndDayButton_pressed"]
+[connection signal="pressed" from="NextTask" to="." method="show_next_event"]
